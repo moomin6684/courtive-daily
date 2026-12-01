@@ -1,0 +1,368 @@
+{
+ "date_kst": "2026.12.01",
+ "us_game_date": "2026.11.30",
+ "timestamp": "auto",
+ "disclaimer": "",
+ "data_source": "CBS · AP · NBA.com",
+ "cover": {
+  "mode": "game_day",
+  "headline": "콜린스 *33득점*\n디트로이트 완승",
+  "focus": {
+   "type": "score",
+   "game": 0
+  }
+ },
+ "games": [
+  {
+   "away": {
+    "abbr": "WAS",
+    "score": 103
+   },
+   "home": {
+    "abbr": "CHA",
+    "score": 115
+   },
+   "ot": 0
+  },
+  {
+   "away": {
+    "abbr": "DEN",
+    "score": 99
+   },
+   "home": {
+    "abbr": "DET",
+    "score": 112
+   },
+   "ot": 0
+  },
+  {
+   "away": {
+    "abbr": "OKC",
+    "score": 109
+   },
+   "home": {
+    "abbr": "BKN",
+    "score": 101
+   },
+   "ot": 0
+  },
+  {
+   "away": {
+    "abbr": "LAL",
+    "score": 105
+   },
+   "home": {
+    "abbr": "HOU",
+    "score": 110
+   },
+   "ot": 0
+  },
+  {
+   "away": {
+    "abbr": "BOS",
+    "score": 125
+   },
+   "home": {
+    "abbr": "DAL",
+    "score": 101
+   },
+   "ot": 0
+  },
+  {
+   "away": {
+    "abbr": "SAS",
+    "score": 125
+   },
+   "home": {
+    "abbr": "MIL",
+    "score": 132
+   },
+   "ot": 0
+  },
+  {
+   "away": {
+    "abbr": "NOP",
+    "score": 113
+   },
+   "home": {
+    "abbr": "SAC",
+    "score": 105
+   },
+   "ot": 0
+  }
+ ],
+ "featured": [
+  {
+   "away": "DEN",
+   "home": "DET",
+   "label": "13점 차 · 커닝햄 결장",
+   "headline": "콜린스 33득점으로 DET 완승",
+   "away_leader": {
+    "name": "니콜라 요키치",
+    "pts": 28,
+    "reb": 18,
+    "ast": 5
+   },
+   "home_leader": {
+    "name": "존 콜린스",
+    "pts": 33,
+    "reb": 4,
+    "ast": 1
+   }
+  },
+  {
+   "away": "LAL",
+   "home": "HOU",
+   "label": "5점 차 · 4연승",
+   "headline": "셍귄 27득점으로 HOU 4연승",
+   "away_leader": {
+    "name": "루카 돈치치",
+    "pts": 26,
+    "reb": 1,
+    "ast": 9
+   },
+   "home_leader": {
+    "name": "알페렌 셍귄",
+    "pts": 27,
+    "reb": 3,
+    "ast": 8
+   }
+  },
+  {
+   "away": "SAS",
+   "home": "MIL",
+   "label": "3점슛 20개 · 시즌 최다",
+   "headline": "MIL이 웸반야마 빠진 SAS 꺾고 2연승",
+   "away_leader": {
+    "name": "스테폰 캐슬",
+    "pts": 27,
+    "reb": 11,
+    "ast": 8
+   },
+   "home_leader": {
+    "name": "라이언 롤린스",
+    "pts": 21,
+    "reb": 7,
+    "ast": 8
+   }
+  }
+ ],
+ "news": [
+  {
+   "status": "공식 발표",
+   "verification": "구단 발표 · 6주 뒤 재검진",
+   "teams": [
+    "MIL"
+   ],
+   "title": "밀워키 마일스 터너\n무릎 인대 염좌",
+   "body": "토요일 OKC전에서 오른쪽 무릎을 다쳤다\nMRI 결과 내측측부인대(MCL) 염좌\n6주 뒤 재검진 예정",
+   "key": {
+    "value": "6",
+    "unit": "주",
+    "label": "재검진까지 · 구단 발표"
+   },
+   "source": "AP · Hoops Rumors"
+  },
+  {
+   "status": "공식 발표",
+   "verification": "총재 발언 · 11월 30일",
+   "title": "NBA 확장 후보\n라스베이거스와 시애틀",
+   "body": "애덤 실버 총재가 두 도시에 매우 집중한다고 밝혀\n미국 내 확장 결론은 올해 안에 내고 싶다는 뜻\n유럽 리그는 2027년 가을 출범 목표",
+   "source": "Hoops Rumors · AP"
+  }
+ ],
+ "standings": {
+  "note": "",
+  "east": [
+   {
+    "rank": 1,
+    "abbr": "PHI",
+    "w": 16,
+    "l": 5
+   },
+   {
+    "rank": 2,
+    "abbr": "ATL",
+    "w": 13,
+    "l": 6
+   },
+   {
+    "rank": 3,
+    "abbr": "DET",
+    "w": 13,
+    "l": 7
+   },
+   {
+    "rank": 4,
+    "abbr": "MIA",
+    "w": 12,
+    "l": 7
+   },
+   {
+    "rank": 5,
+    "abbr": "BOS",
+    "w": 13,
+    "l": 8
+   },
+   {
+    "rank": 6,
+    "abbr": "NYK",
+    "w": 12,
+    "l": 8
+   },
+   {
+    "rank": 7,
+    "abbr": "ORL",
+    "w": 9,
+    "l": 10
+   },
+   {
+    "rank": 8,
+    "abbr": "CLE",
+    "w": 9,
+    "l": 11
+   },
+   {
+    "rank": 9,
+    "abbr": "TOR",
+    "w": 8,
+    "l": 11
+   },
+   {
+    "rank": 10,
+    "abbr": "CHI",
+    "w": 7,
+    "l": 12
+   },
+   {
+    "rank": 11,
+    "abbr": "WAS",
+    "w": 7,
+    "l": 14
+   },
+   {
+    "rank": 12,
+    "abbr": "IND",
+    "w": 6,
+    "l": 14
+   },
+   {
+    "rank": 13,
+    "abbr": "CHA",
+    "w": 5,
+    "l": 14
+   },
+   {
+    "rank": 14,
+    "abbr": "BKN",
+    "w": 5,
+    "l": 15
+   },
+   {
+    "rank": 15,
+    "abbr": "MIL",
+    "w": 4,
+    "l": 18
+   }
+  ],
+  "west": [
+   {
+    "rank": 1,
+    "abbr": "SAS",
+    "w": 17,
+    "l": 5
+   },
+   {
+    "rank": 2,
+    "abbr": "HOU",
+    "w": 16,
+    "l": 5
+   },
+   {
+    "rank": 3,
+    "abbr": "LAL",
+    "w": 16,
+    "l": 5
+   },
+   {
+    "rank": 4,
+    "abbr": "MIN",
+    "w": 15,
+    "l": 6
+   },
+   {
+    "rank": 5,
+    "abbr": "MEM",
+    "w": 15,
+    "l": 6
+   },
+   {
+    "rank": 6,
+    "abbr": "POR",
+    "w": 14,
+    "l": 6
+   },
+   {
+    "rank": 7,
+    "abbr": "DAL",
+    "w": 12,
+    "l": 8
+   },
+   {
+    "rank": 8,
+    "abbr": "DEN",
+    "w": 11,
+    "l": 8
+   },
+   {
+    "rank": 9,
+    "abbr": "GSW",
+    "w": 11,
+    "l": 9
+   },
+   {
+    "rank": 10,
+    "abbr": "OKC",
+    "w": 11,
+    "l": 10
+   },
+   {
+    "rank": 11,
+    "abbr": "PHX",
+    "w": 9,
+    "l": 10
+   },
+   {
+    "rank": 12,
+    "abbr": "NOP",
+    "w": 7,
+    "l": 15
+   },
+   {
+    "rank": 13,
+    "abbr": "LAC",
+    "w": 4,
+    "l": 15
+   },
+   {
+    "rank": 14,
+    "abbr": "UTA",
+    "w": 4,
+    "l": 17
+   },
+   {
+    "rank": 15,
+    "abbr": "SAC",
+    "w": 2,
+    "l": 18
+   }
+  ]
+ },
+ "closing": {
+  "title": "NBA 소식은\n코티브에서",
+  "follow_cta": "매일 전해주는 NBA 소식",
+  "save_cta": "오늘의 브리핑은 저장해 두세요",
+  "references": "경기 · CBS Sports · AP\n뉴스 · NBA.com · Hoops Rumors"
+ },
+ "caption": "NOW / DAILY BRIEF · 2026.12.01\n\n콜린스 33득점 디트로이트 완승\n\n미국 현지 11월 30일 7경기가 열렸어요. 디트로이트는 케이드 커닝햄 없이도 덴버를 112-99로 꺾었습니다. 센터로 나선 존 콜린스가 시즌 최다 33득점(3점슛 9개 중 6개)을 올렸어요.\n\n▸ 디트로이트 112-99 덴버 · 존 콜린스 33득점, 니콜라 요키치 28득점 18리바운드 5어시스트\n▸ 휴스턴 110-105 LA 레이커스 · 알페렌 셍귄 27득점 8어시스트. 휴스턴은 4연승으로 레이커스와 서부 공동 2위\n▸ 밀워키 132-125 샌안토니오 · 시즌 최다 3점슛 20개로 시즌 첫 2연승. 샌안토니오는 웸반야마와 딜런 하퍼가 결장\n▸ 밀워키 마일스 터너, 오른쪽 무릎 내측측부인대(MCL) 염좌로 6주 뒤 재검진 (구단 발표)\n▸ 애덤 실버 총재 \"라스베이거스와 시애틀에 매우 집중\" · 미국 내 확장 결론은 올해 안에 내고 싶다고 밝혔어요\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA결과 #DetroitPistons #DenverNuggets #HoustonRockets #LosAngelesLakers #MilwaukeeBucks #SanAntonioSpurs"
+}
