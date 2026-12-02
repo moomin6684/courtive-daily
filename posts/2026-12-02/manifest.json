@@ -40,7 +40,11 @@
     }
   ],
   "caption_file": "caption.txt",
-  "status": "pending",
+  "status": "published",
   "created_at": "2026-12-02T15:39:25+09:00",
-  "source_data": "data/2026-12-02.json"
+  "source_data": "data/2026-12-02.json",
+  "published_at": "2026-12-02T16:30:25+09:00",
+  "account": "courtive.media",
+  "media_id": "18154175770520837",
+  "permalink": "https://www.instagram.com/p/DgcBY-THLQF/"
 }
