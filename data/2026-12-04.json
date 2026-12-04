@@ -1,0 +1,332 @@
+{
+  "date_kst": "2026.12.04",
+  "us_game_date": "2026.12.03",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP · SI",
+  "cover": {
+    "mode": "game_day",
+    "headline": "2승 19패\n새크라멘토\n*감독 경질*",
+    "focus": {
+      "type": "team",
+      "team": "SAC"
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "WAS",
+        "score": 121
+      },
+      "home": {
+        "abbr": "MIA",
+        "score": 125
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "CLE",
+        "score": 116
+      },
+      "home": {
+        "abbr": "CHI",
+        "score": 104
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "UTA",
+        "score": 109
+      },
+      "home": {
+        "abbr": "POR",
+        "score": 118
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "WAS",
+      "home": "MIA",
+      "max_deficit_overcome": 16,
+      "label": "톰프슨 3점슛 통산 3위",
+      "headline": "마이애미 16점 차 역전승",
+      "away_leader": {
+        "name": "카이샨 조지",
+        "pts": 28,
+        "reb": 6,
+        "ast": 7
+      },
+      "home_leader": {
+        "name": "야니스 아데토쿤보",
+        "pts": 29,
+        "reb": 13,
+        "ast": 3
+      }
+    },
+    {
+      "away": "CLE",
+      "home": "CHI",
+      "label": "하든 통산 어시스트 9001개",
+      "headline": "클리블랜드 4연패 탈출",
+      "away_leader": {
+        "name": "재럿 앨런",
+        "pts": 22,
+        "reb": 12,
+        "ast": 1
+      },
+      "home_leader": {
+        "name": "버디 힐드",
+        "pts": 17,
+        "reb": 8,
+        "ast": 1
+      }
+    },
+    {
+      "away": "UTA",
+      "home": "POR",
+      "label": "아브디야 27득점 10어시스트",
+      "headline": "포틀랜드 2쿼터 40점 폭발",
+      "away_leader": {
+        "name": "대린 피터슨",
+        "pts": 22,
+        "reb": 2,
+        "ast": 3
+      },
+      "home_leader": {
+        "name": "데니 아브디야",
+        "pts": 27,
+        "reb": 8,
+        "ast": 10
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "공식 발표",
+      "verification": "구단 발표 · 임시 감독 우드슨",
+      "teams": [
+        "SAC"
+      ],
+      "title": "새크라멘토\n더그 크리스티 감독 경질",
+      "body": "2승 19패 끝에 감독을 바꿨다\n마이크 우드슨이 임시 감독을 맡는다",
+      "key": {
+        "value": "2–19",
+        "label": "경질 시점 전적"
+      },
+      "source": "NBA.com · Hoops Rumors"
+    },
+    {
+      "status": "공식 발표",
+      "verification": "NBA 발표 · 판정 공개 비판",
+      "teams": [
+        "TOR"
+      ],
+      "title": "토론토 다르코 라야코비치\n감독 벌금 2만 5천 달러",
+      "body": "12월 1일 휴스턴전 패배 뒤\n심판 판정을 공개 비판했다",
+      "key": {
+        "value": "2만 5천",
+        "unit": "달러",
+        "label": "벌금 · NBA 발표"
+      },
+      "source": "NBA.com"
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "PHI",
+        "w": 18,
+        "l": 5
+      },
+      {
+        "rank": 2,
+        "abbr": "MIA",
+        "w": 14,
+        "l": 7
+      },
+      {
+        "rank": 3,
+        "abbr": "DET",
+        "w": 14,
+        "l": 7
+      },
+      {
+        "rank": 4,
+        "abbr": "BOS",
+        "w": 14,
+        "l": 8
+      },
+      {
+        "rank": 5,
+        "abbr": "ATL",
+        "w": 13,
+        "l": 8
+      },
+      {
+        "rank": 6,
+        "abbr": "NYK",
+        "w": 12,
+        "l": 10
+      },
+      {
+        "rank": 7,
+        "abbr": "ORL",
+        "w": 10,
+        "l": 10
+      },
+      {
+        "rank": 8,
+        "abbr": "CLE",
+        "w": 10,
+        "l": 12
+      },
+      {
+        "rank": 9,
+        "abbr": "TOR",
+        "w": 8,
+        "l": 13
+      },
+      {
+        "rank": 10,
+        "abbr": "CHI",
+        "w": 8,
+        "l": 13
+      },
+      {
+        "rank": 11,
+        "abbr": "IND",
+        "w": 8,
+        "l": 14
+      },
+      {
+        "rank": 12,
+        "abbr": "WAS",
+        "w": 7,
+        "l": 15
+      },
+      {
+        "rank": 13,
+        "abbr": "BKN",
+        "w": 6,
+        "l": 15
+      },
+      {
+        "rank": 14,
+        "abbr": "CHA",
+        "w": 5,
+        "l": 15
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 18
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 18,
+        "l": 5
+      },
+      {
+        "rank": 2,
+        "abbr": "HOU",
+        "w": 17,
+        "l": 5
+      },
+      {
+        "rank": 3,
+        "abbr": "LAL",
+        "w": 17,
+        "l": 5
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 17,
+        "l": 6
+      },
+      {
+        "rank": 5,
+        "abbr": "POR",
+        "w": 15,
+        "l": 7
+      },
+      {
+        "rank": 6,
+        "abbr": "MEM",
+        "w": 15,
+        "l": 8
+      },
+      {
+        "rank": 7,
+        "abbr": "DAL",
+        "w": 12,
+        "l": 9
+      },
+      {
+        "rank": 8,
+        "abbr": "DEN",
+        "w": 11,
+        "l": 9
+      },
+      {
+        "rank": 9,
+        "abbr": "GSW",
+        "w": 11,
+        "l": 10
+      },
+      {
+        "rank": 10,
+        "abbr": "OKC",
+        "w": 11,
+        "l": 11
+      },
+      {
+        "rank": 11,
+        "abbr": "PHX",
+        "w": 10,
+        "l": 11
+      },
+      {
+        "rank": 12,
+        "abbr": "NOP",
+        "w": 7,
+        "l": 16
+      },
+      {
+        "rank": 13,
+        "abbr": "LAC",
+        "w": 5,
+        "l": 16
+      },
+      {
+        "rank": 14,
+        "abbr": "UTA",
+        "w": 5,
+        "l": 18
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 2,
+        "l": 19
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP · SI\n뉴스 · NBA.com · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.04\n\n새크라멘토 감독 경질\n\n새크라멘토가 2승 19패에 그친 끝에 더그 크리스티 감독을 경질했어요. 스콧 페리 단장이 공식 발표했고, 마이크 우드슨 수석코치가 임시 감독을 맡습니다.\n\n미국 현지 12월 3일에는 3경기가 열렸어요.\n\n▸ 마이애미 125-121 워싱턴 · 16점 차를 뒤집은 역전승. 야니스 아데토쿤보 29득점 13리바운드, 뱀 아데바요 23득점 13리바운드 9어시스트. 클레이 톰프슨은 3점슛으로 레이 앨런을 넘어 통산 3위에 올랐어요\n▸ 클리블랜드 116-104 시카고 · 4연패 탈출. 재럿 앨런 22득점 12리바운드, 제임스 하든 19득점 9어시스트로 통산 어시스트 9001개\n▸ 포틀랜드 118-109 유타 · 2쿼터에만 40점. 데니 아브디야 27득점 8리바운드 10어시스트\n▸ 토론토 다르코 라야코비치 감독이 심판 판정을 공개 비판해 벌금 2만 5천 달러를 받았어요 (NBA 발표)\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA결과 #SacramentoKings #MiamiHeat #WashingtonWizards #ClevelandCavaliers #ChicagoBulls #PortlandTrailBlazers #UtahJazz #TorontoRaptors"
+}
