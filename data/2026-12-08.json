@@ -1,0 +1,328 @@
+{
+  "date_kst": "2026.12.08",
+  "us_game_date": "2026.12.07",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP · NBA.com",
+  "cover": {
+    "mode": "game_day",
+    "headline": "커리 복귀전\n*47득점* 폭발",
+    "focus": {
+      "type": "score",
+      "game": 0
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "GSW",
+        "score": 120
+      },
+      "home": {
+        "abbr": "NOP",
+        "score": 119
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "CHA",
+        "score": 111
+      },
+      "home": {
+        "abbr": "TOR",
+        "score": 117
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "MIA",
+        "score": 110
+      },
+      "home": {
+        "abbr": "IND",
+        "score": 138
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "BKN",
+        "score": 118
+      },
+      "home": {
+        "abbr": "CHI",
+        "score": 91
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "GSW",
+      "home": "NOP",
+      "label": "커리 3점슛 12개 중 9개",
+      "headline": "골든스테이트 1점 차 승리",
+      "away_leader": {
+        "name": "스테픈 커리",
+        "pts": 47,
+        "reb": 2,
+        "ast": 3
+      },
+      "home_leader": {
+        "name": "자이언 윌리엄슨",
+        "pts": 29,
+        "reb": 9,
+        "ast": 3
+      }
+    },
+    {
+      "away": "CHA",
+      "home": "TOR",
+      "label": "구단 최다 득점 타이",
+      "headline": "반스 54득점 토론토 승리",
+      "away_leader": {
+        "name": "나즈 리드",
+        "pts": 24,
+        "reb": 14,
+        "ast": 1
+      },
+      "home_leader": {
+        "name": "스코티 반스",
+        "pts": 54,
+        "reb": 7,
+        "ast": 7
+      }
+    },
+    {
+      "away": "MIA",
+      "home": "IND",
+      "label": "할리버튼 21분 33득점",
+      "headline": "인디애나 28점 차 대승",
+      "away_leader": {
+        "name": "뱀 아데바요",
+        "pts": 20,
+        "reb": 1,
+        "ast": 1
+      },
+      "home_leader": {
+        "name": "타이리스 할리버튼",
+        "pts": 33,
+        "reb": 3,
+        "ast": 4
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "보도",
+      "verification": "법원 심리 · 이사회 승인 남음",
+      "teams": [
+        "LAL"
+      ],
+      "title": "레이커스 버스 가문\n남은 지분 매각 임박",
+      "body": "쿠슈너와 아이거 그룹에 넘길 전망\n지니 버스는 거버너에서 물러날 듯\n법원 심리와 리그 승인이 남았다",
+      "source": "디 애슬레틱 · ESPN",
+      "key": {
+        "value": "17.8",
+        "unit": "%",
+        "label": "매각 대상 지분 · 보도"
+      }
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "PHI",
+        "w": 18,
+        "l": 6
+      },
+      {
+        "rank": 2,
+        "abbr": "BOS",
+        "w": 15,
+        "l": 8
+      },
+      {
+        "rank": 3,
+        "abbr": "MIA",
+        "w": 14,
+        "l": 8
+      },
+      {
+        "rank": 4,
+        "abbr": "DET",
+        "w": 14,
+        "l": 8
+      },
+      {
+        "rank": 5,
+        "abbr": "ATL",
+        "w": 14,
+        "l": 8
+      },
+      {
+        "rank": 6,
+        "abbr": "ORL",
+        "w": 11,
+        "l": 10
+      },
+      {
+        "rank": 7,
+        "abbr": "NYK",
+        "w": 12,
+        "l": 11
+      },
+      {
+        "rank": 8,
+        "abbr": "CLE",
+        "w": 10,
+        "l": 13
+      },
+      {
+        "rank": 9,
+        "abbr": "TOR",
+        "w": 9,
+        "l": 13
+      },
+      {
+        "rank": 10,
+        "abbr": "IND",
+        "w": 9,
+        "l": 14
+      },
+      {
+        "rank": 11,
+        "abbr": "CHI",
+        "w": 8,
+        "l": 14
+      },
+      {
+        "rank": 12,
+        "abbr": "WAS",
+        "w": 8,
+        "l": 15
+      },
+      {
+        "rank": 13,
+        "abbr": "BKN",
+        "w": 7,
+        "l": 15
+      },
+      {
+        "rank": 14,
+        "abbr": "CHA",
+        "w": 5,
+        "l": 16
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 19
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 19,
+        "l": 5
+      },
+      {
+        "rank": 2,
+        "abbr": "HOU",
+        "w": 18,
+        "l": 5
+      },
+      {
+        "rank": 3,
+        "abbr": "LAL",
+        "w": 18,
+        "l": 5
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 18,
+        "l": 6
+      },
+      {
+        "rank": 5,
+        "abbr": "MEM",
+        "w": 16,
+        "l": 8
+      },
+      {
+        "rank": 6,
+        "abbr": "POR",
+        "w": 15,
+        "l": 8
+      },
+      {
+        "rank": 7,
+        "abbr": "DEN",
+        "w": 12,
+        "l": 9
+      },
+      {
+        "rank": 8,
+        "abbr": "DAL",
+        "w": 12,
+        "l": 10
+      },
+      {
+        "rank": 9,
+        "abbr": "GSW",
+        "w": 12,
+        "l": 10
+      },
+      {
+        "rank": 10,
+        "abbr": "OKC",
+        "w": 11,
+        "l": 12
+      },
+      {
+        "rank": 11,
+        "abbr": "PHX",
+        "w": 10,
+        "l": 12
+      },
+      {
+        "rank": 12,
+        "abbr": "NOP",
+        "w": 7,
+        "l": 17
+      },
+      {
+        "rank": 13,
+        "abbr": "UTA",
+        "w": 6,
+        "l": 18
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 5,
+        "l": 17
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 2,
+        "l": 20
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP\n뉴스 · 디 애슬레틱 · ESPN · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.08\n\n커리 복귀전 47득점 폭발\n\n미국 현지 12월 7일에는 4경기가 열렸어요.\n\n▸ 골든스테이트 120-119 뉴올리언스 · 오른쪽 복사근 부상으로 9경기를 쉰 스테픈 커리가 복귀전에서 3점슛 12개 중 9개를 넣으며 47득점을 기록했어요. 종료 4분 8초 전 7점 차를 뒤집었고, 찰스 배시의 레이업이 결승점이 됐어요. 뉴올리언스는 자이언 윌리엄슨이 29득점 9리바운드, 이적 후 첫 경기를 치른 제일런 그린이 19득점을 올렸어요.\n▸ 토론토 117-111 샬럿 · 스코티 반스가 야투 38개 중 23개를 넣으며 54득점 7리바운드 7어시스트를 기록해 프레드 밴블릿의 구단 한 경기 최다 득점과 타이를 이뤘어요. 샬럿은 나즈 리드가 24득점 14리바운드를 올렸지만 원정 9연패에 빠졌어요.\n▸ 인디애나 138-110 마이애미 · 타이리스 할리버튼이 21분만 뛰고 시즌 최다 33득점을 올렸어요. 인디애나는 3점슛 37개 중 20개를 넣으며 3연승을 달렸고, 마이애미의 4연승은 끝났어요. 마이애미는 뱀 아데바요가 20득점을 올렸고, 야니스 아데토쿤보는 왼쪽 발가락 통증으로 결장했어요.\n▸ 브루클린 118-91 시카고 · 줄리어스 랜들 24득점, 대니 울프 22득점 10리바운드로 시즌 첫 2연승\n\n▸ 레이커스 버스 가문이 남은 지분 17.8%를 조슈아 쿠슈너·밥 아이거 그룹에 파는 합의에 가까워졌다고 디 애슬레틱이 보도했어요. 지니 버스는 거버너 자리를 내려놓고 소수 지분 구단주로 남을 계획이에요. 법원 심리와 NBA 이사회 승인이 남아 있어요 (보도)\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA결과 #StephenCurry #GoldenStateWarriors #TorontoRaptors #IndianaPacers"
+}
