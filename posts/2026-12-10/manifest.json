@@ -24,7 +24,11 @@
     }
   ],
   "caption_file": "caption.txt",
-  "status": "pending",
+  "status": "published",
   "created_at": "2026-12-10T15:09:01+09:00",
-  "source_data": "data/2026-12-10.json"
+  "source_data": "data/2026-12-10.json",
+  "published_at": "2026-12-10T17:42:35+09:00",
+  "account": "courtive.media",
+  "media_id": "18149810488579343",
+  "permalink": "https://www.instagram.com/p/DgwwBd0m90G/"
 }
