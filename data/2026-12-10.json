@@ -1,0 +1,229 @@
+{
+  "date_kst": "2026.12.10",
+  "us_game_date": "2026.12.09",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS Sports",
+  "cover": {
+    "mode": "no_games",
+    "headline": "말릭 비즐리\n도박 *유죄 인정*",
+    "focus": {
+      "type": "team",
+      "team": "MIL"
+    }
+  },
+  "games": [],
+  "featured": [],
+  "news": [
+    {
+      "status": "공식 발표",
+      "verification": "법원 유죄 인정 · 선고 2027년 10월",
+      "teams": [],
+      "title": "말릭 비즐리\n스포츠 도박\n유죄 인정",
+      "body": "밀워키 시절 베팅에 맞춰 플레이를 바꿨다\n선고는 2027년 10월 21일\nNBA 영구 제명 가능성이 거론된다",
+      "source": "CBS · Hoops Rumors"
+    },
+    {
+      "status": "부상 업데이트",
+      "verification": "최소 12월 14일까지 결장 전망",
+      "teams": [],
+      "title": "레이커스\n루카 돈치치\n유타전 결장",
+      "body": "오른쪽 종아리 타박상\n지난 일요일 OKC전에서 다쳤다\n다음 경기는 월요일 뉴올리언스전",
+      "source": "Hoops Rumors · CBS"
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "PHI",
+        "w": 18,
+        "l": 6
+      },
+      {
+        "rank": 2,
+        "abbr": "BOS",
+        "w": 16,
+        "l": 8
+      },
+      {
+        "rank": 3,
+        "abbr": "MIA",
+        "w": 14,
+        "l": 8
+      },
+      {
+        "rank": 4,
+        "abbr": "DET",
+        "w": 14,
+        "l": 8
+      },
+      {
+        "rank": 5,
+        "abbr": "ATL",
+        "w": 14,
+        "l": 9
+      },
+      {
+        "rank": 6,
+        "abbr": "ORL",
+        "w": 11,
+        "l": 10
+      },
+      {
+        "rank": 7,
+        "abbr": "NYK",
+        "w": 12,
+        "l": 11
+      },
+      {
+        "rank": 8,
+        "abbr": "CLE",
+        "w": 10,
+        "l": 13
+      },
+      {
+        "rank": 9,
+        "abbr": "TOR",
+        "w": 9,
+        "l": 13
+      },
+      {
+        "rank": 10,
+        "abbr": "IND",
+        "w": 9,
+        "l": 14
+      },
+      {
+        "rank": 11,
+        "abbr": "CHI",
+        "w": 8,
+        "l": 14
+      },
+      {
+        "rank": 12,
+        "abbr": "WAS",
+        "w": 8,
+        "l": 15
+      },
+      {
+        "rank": 13,
+        "abbr": "BKN",
+        "w": 7,
+        "l": 15
+      },
+      {
+        "rank": 14,
+        "abbr": "CHA",
+        "w": 5,
+        "l": 16
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 19
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 20,
+        "l": 5
+      },
+      {
+        "rank": 2,
+        "abbr": "HOU",
+        "w": 18,
+        "l": 5
+      },
+      {
+        "rank": 3,
+        "abbr": "LAL",
+        "w": 18,
+        "l": 5
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 18,
+        "l": 6
+      },
+      {
+        "rank": 5,
+        "abbr": "POR",
+        "w": 15,
+        "l": 8
+      },
+      {
+        "rank": 6,
+        "abbr": "MEM",
+        "w": 16,
+        "l": 9
+      },
+      {
+        "rank": 7,
+        "abbr": "DEN",
+        "w": 12,
+        "l": 9
+      },
+      {
+        "rank": 8,
+        "abbr": "DAL",
+        "w": 12,
+        "l": 10
+      },
+      {
+        "rank": 9,
+        "abbr": "GSW",
+        "w": 12,
+        "l": 10
+      },
+      {
+        "rank": 10,
+        "abbr": "OKC",
+        "w": 11,
+        "l": 12
+      },
+      {
+        "rank": 11,
+        "abbr": "PHX",
+        "w": 10,
+        "l": 12
+      },
+      {
+        "rank": 12,
+        "abbr": "NOP",
+        "w": 7,
+        "l": 17
+      },
+      {
+        "rank": 13,
+        "abbr": "UTA",
+        "w": 6,
+        "l": 18
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 5,
+        "l": 17
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 2,
+        "l": 20
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "일정 · CBS Sports\n뉴스 · CBS Sports · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.10\n\n말릭 비즐리 도박 유죄 인정\n\n미국 현지 12월 9일은 NBA 경기가 없는 날이었어요. NBA컵 결승(보스턴 vs 샌안토니오)은 현지 금요일 인디애나폴리스에서 열려요.\n\n▸ 말릭 비즐리가 브루클린 연방법원에서 스포츠 도박 사건 유죄를 인정했어요. 2023-24시즌 밀워키 시절 자신의 기록에 걸린 베팅에 맞춰 플레이를 바꿨다고 인정했고, 혐의는 전신 사기 공모 1건으로 정리됐어요. 연방 당국 기준 양형은 24~30개월, 선고는 2027년 10월 21일이에요. 존테이 포터처럼 NBA 영구 제명 가능성이 거론돼요.\n▸ 레이커스 루카 돈치치가 오른쪽 종아리 타박상으로 현지 목요일 유타전에 결장해요. 지난 일요일 OKC전에서 다쳤고, 레이커스의 다음 경기는 월요일 뉴올리언스전이에요. 오스틴 리브스는 출전할 수 있어요.\n\n순위는 어젯밤 경기가 없어 그대로예요.\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA컵 #LosAngelesLakers #MilwaukeeBucks"
+}
