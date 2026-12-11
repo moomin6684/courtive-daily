@@ -1,0 +1,422 @@
+{
+  "date_kst": "12월 11일",
+  "us_game_date": "2026.12.10",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP",
+  "cover": {
+    "mode": "game_day",
+    "headline": "포지엠스키\n야투율 *100%*",
+    "focus": {
+      "type": "team",
+      "team": "GSW"
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "CHI",
+        "score": 106
+      },
+      "home": {
+        "abbr": "ORL",
+        "score": 101
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "DET",
+        "score": 110
+      },
+      "home": {
+        "abbr": "PHI",
+        "score": 93
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "IND",
+        "score": 105
+      },
+      "home": {
+        "abbr": "WAS",
+        "score": 106
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "NYK",
+        "score": 114
+      },
+      "home": {
+        "abbr": "CHA",
+        "score": 103
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "CLE",
+        "score": 89
+      },
+      "home": {
+        "abbr": "MIA",
+        "score": 139
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "NOP",
+        "score": 116
+      },
+      "home": {
+        "abbr": "BKN",
+        "score": 121
+      },
+      "ot": 1
+    },
+    {
+      "away": {
+        "abbr": "POR",
+        "score": 95
+      },
+      "home": {
+        "abbr": "DAL",
+        "score": 129
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "TOR",
+        "score": 130
+      },
+      "home": {
+        "abbr": "MIL",
+        "score": 119
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "OKC",
+        "score": 123
+      },
+      "home": {
+        "abbr": "PHX",
+        "score": 104
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "DEN",
+        "score": 117
+      },
+      "home": {
+        "abbr": "GSW",
+        "score": 142
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "MIN",
+        "score": 106
+      },
+      "home": {
+        "abbr": "SAC",
+        "score": 109
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "UTA",
+        "score": 120
+      },
+      "home": {
+        "abbr": "LAL",
+        "score": 119
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "HOU",
+        "score": 127
+      },
+      "home": {
+        "abbr": "LAC",
+        "score": 113
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "NOP",
+      "home": "BKN",
+      "label": "랜들 32득점 6리바운드",
+      "headline": "브루클린 연장 끝 3연승",
+      "away_leader": {
+        "name": "자이언 윌리엄슨",
+        "pts": 31,
+        "reb": 5,
+        "ast": 6
+      },
+      "home_leader": {
+        "name": "줄리어스 랜들",
+        "pts": 32,
+        "reb": 6,
+        "ast": 4
+      }
+    },
+    {
+      "away": "IND",
+      "home": "WAS",
+      "label": "트레이 영 26득점 12어시스트",
+      "headline": "트레이 영 결승 플로터",
+      "away_leader": {
+        "name": "파스칼 시아캄",
+        "pts": 20,
+        "reb": 6,
+        "ast": 3
+      },
+      "home_leader": {
+        "name": "트레이 영",
+        "pts": 26,
+        "reb": 5,
+        "ast": 12
+      }
+    },
+    {
+      "away": "CLE",
+      "home": "MIA",
+      "label": "아데토쿤보 21득점 7어시스트",
+      "headline": "마이애미 50점 차 대승",
+      "away_leader": {
+        "name": "도노반 미첼",
+        "pts": 20,
+        "reb": 5,
+        "ast": 3
+      },
+      "home_leader": {
+        "name": "야니스 아데토쿤보",
+        "pts": 21,
+        "reb": 4,
+        "ast": 7
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "부상 업데이트",
+      "verification": "구단 발표 · 출전 여부 미정",
+      "teams": [
+        "SAS"
+      ],
+      "title": "웸반야마와 하퍼\nNBA컵 결승\n출전 불투명",
+      "body": "웸반야마는 왼쪽 무릎 타박상\n하퍼는 오른쪽 발목 염좌\n켈던 존슨은 햄스트링 부상으로 몇 주 결장",
+      "source": "Yahoo Sports · Hoops Rumors"
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "PHI",
+        "w": 18,
+        "l": 7
+      },
+      {
+        "rank": 2,
+        "abbr": "BOS",
+        "w": 16,
+        "l": 8
+      },
+      {
+        "rank": 3,
+        "abbr": "MIA",
+        "w": 15,
+        "l": 8
+      },
+      {
+        "rank": 4,
+        "abbr": "DET",
+        "w": 15,
+        "l": 8
+      },
+      {
+        "rank": 5,
+        "abbr": "ATL",
+        "w": 14,
+        "l": 9
+      },
+      {
+        "rank": 6,
+        "abbr": "NYK",
+        "w": 13,
+        "l": 11
+      },
+      {
+        "rank": 7,
+        "abbr": "ORL",
+        "w": 11,
+        "l": 11
+      },
+      {
+        "rank": 8,
+        "abbr": "TOR",
+        "w": 10,
+        "l": 13
+      },
+      {
+        "rank": 9,
+        "abbr": "CLE",
+        "w": 10,
+        "l": 14
+      },
+      {
+        "rank": 10,
+        "abbr": "CHI",
+        "w": 9,
+        "l": 14
+      },
+      {
+        "rank": 11,
+        "abbr": "WAS",
+        "w": 9,
+        "l": 15
+      },
+      {
+        "rank": 12,
+        "abbr": "IND",
+        "w": 9,
+        "l": 15
+      },
+      {
+        "rank": 13,
+        "abbr": "BKN",
+        "w": 8,
+        "l": 15
+      },
+      {
+        "rank": 14,
+        "abbr": "CHA",
+        "w": 5,
+        "l": 17
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 20
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 20,
+        "l": 5
+      },
+      {
+        "rank": 2,
+        "abbr": "HOU",
+        "w": 19,
+        "l": 5
+      },
+      {
+        "rank": 3,
+        "abbr": "LAL",
+        "w": 18,
+        "l": 6
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 18,
+        "l": 7
+      },
+      {
+        "rank": 5,
+        "abbr": "MEM",
+        "w": 16,
+        "l": 9
+      },
+      {
+        "rank": 6,
+        "abbr": "POR",
+        "w": 15,
+        "l": 9
+      },
+      {
+        "rank": 7,
+        "abbr": "GSW",
+        "w": 13,
+        "l": 10
+      },
+      {
+        "rank": 8,
+        "abbr": "DAL",
+        "w": 13,
+        "l": 10
+      },
+      {
+        "rank": 9,
+        "abbr": "DEN",
+        "w": 12,
+        "l": 10
+      },
+      {
+        "rank": 10,
+        "abbr": "OKC",
+        "w": 12,
+        "l": 12
+      },
+      {
+        "rank": 11,
+        "abbr": "PHX",
+        "w": 10,
+        "l": 13
+      },
+      {
+        "rank": 12,
+        "abbr": "NOP",
+        "w": 7,
+        "l": 18
+      },
+      {
+        "rank": 13,
+        "abbr": "UTA",
+        "w": 7,
+        "l": 18
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 5,
+        "l": 18
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 3,
+        "l": 20
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP\n뉴스 · ESPN · Yahoo Sports · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.11\n\n포지엠스키 야투율 100%\n\n미국 현지 12월 10일 13경기가 열렸어요. 골든스테이트의 브랜딘 포지엠스키는 덴버전에서 야투 9개를 모두 넣으며 23득점 7리바운드 7어시스트를 올렸어요. 골든스테이트는 142-117로 이겼어요.\n\n▸ 브루클린 121-116 뉴올리언스 (연장) · 줄리어스 랜들이 32득점 6리바운드를 올렸어요. 브루클린은 연장 종료 2분 48초 전 3점 뒤졌지만 10-0 런으로 뒤집고 3연승을 달렸어요. 대니 울프 21득점 12리바운드, 마이클 포터 주니어 21득점 13리바운드. 뉴올리언스는 자이언 윌리엄슨 31득점, 트레이 머피 3세 22득점.\n▸ 워싱턴 106-105 인디애나 · 트레이 영이 26득점 12어시스트를 기록하고 종료 9.1초 전 결승 플로터를 넣었어요. 워싱턴은 블록슛 20개를 기록했는데, NBA 한 경기 20블록은 2020년 이후 처음이에요. 앤서니 데이비스 15득점 14리바운드 7어시스트 5블록. 인디애나는 파스칼 시아캄 20득점.\n▸ 마이애미 139-89 클리블랜드 · 50점 차 승리는 마이애미 구단 역대 두 번째로 큰 점수 차예요. 야니스 아데토쿤보 21득점 7어시스트, 뱀 아데바요 20득점 11리바운드. 클리블랜드는 도노반 미첼과 제임스 하든이 20득점씩, 11경기 만에 돌아온 에반 모블리는 2득점에 그쳤어요.\n\n그 밖의 경기\n시카고 106-101 올랜도 · 디트로이트 110-93 필라델피아 · 뉴욕 114-103 샬럿 · 댈러스 129-95 포틀랜드 · 토론토 130-119 밀워키 · OKC 123-104 피닉스 · 골든스테이트 142-117 덴버 · 새크라멘토 109-106 미네소타 · 유타 120-119 LA 레이커스 · 휴스턴 127-113 LA 클리퍼스\n\n▸ 샌안토니오의 빅터 웸반야마(왼쪽 무릎 타박상)와 딜런 하퍼(오른쪽 발목 염좌)는 보스턴과의 NBA컵 결승 출전이 불투명해요. 켈던 존슨은 햄스트링 부상으로 몇 주 결장해요.\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA결과 #GoldenStateWarriors #BrooklynNets #NewOrleansPelicans #WashingtonWizards #MiamiHeat #SanAntonioSpurs"
+}
