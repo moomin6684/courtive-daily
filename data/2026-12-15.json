@@ -1,0 +1,420 @@
+{
+  "date_kst": "12월 15일",
+  "us_game_date": "2026.12.14",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP",
+  "cover": {
+    "mode": "game_day",
+    "headline": "2점 차 승부\n랜들 *버저비터*",
+    "focus": {
+      "type": "score",
+      "game": 0
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "BKN",
+        "score": 108
+      },
+      "home": {
+        "abbr": "DET",
+        "score": 106
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "GSW",
+        "score": 129
+      },
+      "home": {
+        "abbr": "MEM",
+        "score": 135
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "MIA",
+        "score": 125
+      },
+      "home": {
+        "abbr": "CHI",
+        "score": 120
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "PHI",
+        "score": 101
+      },
+      "home": {
+        "abbr": "ORL",
+        "score": 133
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "TOR",
+        "score": 99
+      },
+      "home": {
+        "abbr": "CHA",
+        "score": 110
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "WAS",
+        "score": 103
+      },
+      "home": {
+        "abbr": "BOS",
+        "score": 134
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "MIL",
+        "score": 104
+      },
+      "home": {
+        "abbr": "DAL",
+        "score": 119
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "NYK",
+        "score": 113
+      },
+      "home": {
+        "abbr": "HOU",
+        "score": 107
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "ATL",
+        "score": 106
+      },
+      "home": {
+        "abbr": "PHX",
+        "score": 124
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "MIN",
+        "score": 119
+      },
+      "home": {
+        "abbr": "UTA",
+        "score": 115
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "NOP",
+        "score": 103
+      },
+      "home": {
+        "abbr": "LAL",
+        "score": 111
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "BKN",
+      "home": "DET",
+      "label": "랜들 25득점 · 11리바운드",
+      "headline": "버저비터로 디트로이트 제압",
+      "away_leader": {
+        "name": "줄리어스 랜들",
+        "pts": 25,
+        "reb": 11,
+        "ast": 1
+      },
+      "home_leader": {
+        "name": "대니스 젠킨스",
+        "pts": 21,
+        "reb": 2,
+        "ast": 3
+      }
+    },
+    {
+      "away": "GSW",
+      "home": "MEM",
+      "label": "코워드 커리어 하이 44득점",
+      "headline": "커리 40득점에도 멤피스 승리",
+      "away_leader": {
+        "name": "스테픈 커리",
+        "pts": 40,
+        "reb": 4,
+        "ast": 3
+      },
+      "home_leader": {
+        "name": "세드릭 코워드",
+        "pts": 44,
+        "reb": 6,
+        "ast": 6
+      }
+    },
+    {
+      "away": "MIA",
+      "home": "CHI",
+      "label": "야니스 28득점 트리플더블",
+      "headline": "2쿼터 압도한 마이애미",
+      "away_leader": {
+        "name": "뱀 아데바요",
+        "pts": 30,
+        "reb": 7,
+        "ast": 1
+      },
+      "home_leader": {
+        "name": "노먼 파월",
+        "pts": 34,
+        "reb": 3,
+        "ast": 2
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "보도",
+      "verification": "보도 · 레이커스 공식 반발",
+      "teams": [
+        "LAL"
+      ],
+      "title": "LA 레이커스\n중계권료 지급\n중단 통보",
+      "body": "스펙트럼 스포츠넷이 남은 시즌 중계권료를 내지 않겠다고 통보\n첫 미납일은 12월 31일\n레이커스는 성명을 내고 강하게 반발",
+      "source": "The Athletic · Puck · Hoops Rumors",
+      "key": {
+        "value": "2억",
+        "unit": "달러",
+        "label": "연간 중계권료 · 보도"
+      }
+    },
+    {
+      "status": "부상 업데이트",
+      "verification": "구단 발표 · 10~14일 뒤 재검진",
+      "teams": [
+        "ATL"
+      ],
+      "title": "애틀랜타\n잘렌 존슨\n왼쪽 발목 염좌",
+      "body": "포틀랜드전 1쿼터에 왼쪽 발목을 다쳤다\n구단은 10~14일 뒤 상태를 다시 확인\n올 시즌 평균 19.7득점 · 8.9리바운드",
+      "source": "구단 발표 · Hoops Rumors",
+      "key": {
+        "value": "10–14",
+        "unit": "일",
+        "label": "재검진까지 · 구단 발표"
+      }
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "BOS",
+        "w": 18,
+        "l": 8
+      },
+      {
+        "rank": 2,
+        "abbr": "MIA",
+        "w": 17,
+        "l": 8
+      },
+      {
+        "rank": 3,
+        "abbr": "PHI",
+        "w": 18,
+        "l": 9
+      },
+      {
+        "rank": 4,
+        "abbr": "ATL",
+        "w": 15,
+        "l": 10
+      },
+      {
+        "rank": 5,
+        "abbr": "DET",
+        "w": 15,
+        "l": 10
+      },
+      {
+        "rank": 6,
+        "abbr": "ORL",
+        "w": 13,
+        "l": 11
+      },
+      {
+        "rank": 7,
+        "abbr": "NYK",
+        "w": 14,
+        "l": 12
+      },
+      {
+        "rank": 8,
+        "abbr": "TOR",
+        "w": 10,
+        "l": 15
+      },
+      {
+        "rank": 9,
+        "abbr": "CHI",
+        "w": 10,
+        "l": 15
+      },
+      {
+        "rank": 10,
+        "abbr": "CLE",
+        "w": 10,
+        "l": 15
+      },
+      {
+        "rank": 11,
+        "abbr": "IND",
+        "w": 10,
+        "l": 15
+      },
+      {
+        "rank": 12,
+        "abbr": "BKN",
+        "w": 9,
+        "l": 16
+      },
+      {
+        "rank": 13,
+        "abbr": "WAS",
+        "w": 9,
+        "l": 17
+      },
+      {
+        "rank": 14,
+        "abbr": "CHA",
+        "w": 7,
+        "l": 17
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 22
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 21,
+        "l": 5
+      },
+      {
+        "rank": 2,
+        "abbr": "LAL",
+        "w": 19,
+        "l": 6
+      },
+      {
+        "rank": 3,
+        "abbr": "MIN",
+        "w": 20,
+        "l": 7
+      },
+      {
+        "rank": 4,
+        "abbr": "HOU",
+        "w": 19,
+        "l": 7
+      },
+      {
+        "rank": 5,
+        "abbr": "MEM",
+        "w": 18,
+        "l": 9
+      },
+      {
+        "rank": 6,
+        "abbr": "POR",
+        "w": 15,
+        "l": 10
+      },
+      {
+        "rank": 7,
+        "abbr": "DAL",
+        "w": 14,
+        "l": 10
+      },
+      {
+        "rank": 8,
+        "abbr": "DEN",
+        "w": 13,
+        "l": 10
+      },
+      {
+        "rank": 9,
+        "abbr": "GSW",
+        "w": 14,
+        "l": 11
+      },
+      {
+        "rank": 10,
+        "abbr": "OKC",
+        "w": 13,
+        "l": 12
+      },
+      {
+        "rank": 11,
+        "abbr": "PHX",
+        "w": 11,
+        "l": 14
+      },
+      {
+        "rank": 12,
+        "abbr": "NOP",
+        "w": 8,
+        "l": 19
+      },
+      {
+        "rank": 13,
+        "abbr": "UTA",
+        "w": 7,
+        "l": 20
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 5,
+        "l": 19
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 3,
+        "l": 21
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP\n뉴스 · The Athletic · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.15\n\n2점 차 승부 랜들 버저비터\n\n미국 현지 12월 14일 11경기가 열렸어요. 브루클린은 줄리어스 랜들의 버저비터로 디트로이트를 108-106으로 꺾었어요. 종료 1.8초 전 대니스 젠킨스의 3점슛으로 동점이 됐지만, 랜들이 마지막 공격에서 돌아서며 던진 슛이 종료 버저와 함께 들어갔어요.\n\n▸ 브루클린 108-106 디트로이트 · 랜들 25득점 11리바운드, 미켈 브라운 주니어 22득점 8어시스트, 노아 클라우니 21득점. 브루클린은 최근 5경기에서 4승이에요. 디트로이트는 젠킨스 21득점, 어사 톰프슨 12득점 9리바운드.\n▸ 멤피스 135-129 골든스테이트 · 2년 차 세드릭 코워드가 커리어 하이 44득점(야투 16/26)을 넣었어요. 스테픈 커리는 40득점(3점슛 8/14)으로 드마 드로잔을 넘어 NBA 통산 득점 16위(26,940점)에 올랐어요.\n▸ 마이애미 125-120 시카고 · 마이애미가 2쿼터를 47-24로 따냈어요. 뱀 아데바요 30득점 7리바운드, 야니스 아데토쿤보는 28득점 10어시스트로 마이애미 이적 후 세 번째 트리플더블을 기록했어요. 시카고는 노먼 파월이 시즌 최다 34득점.\n\n그 밖의 경기\n올랜도 133-101 필라델피아 · 샬럿 110-99 토론토 · 보스턴 134-103 워싱턴 · 댈러스 119-104 밀워키 · 뉴욕 113-107 휴스턴 · 피닉스 124-106 애틀랜타 · 미네소타 119-115 유타 · LA 레이커스 111-103 뉴올리언스\n\n▸ 레이커스 중계사 스펙트럼 스포츠넷이 이번 시즌 남은 중계권료를 내지 않겠다고 레이커스에 통보했어요(The Athletic·Puck 보도). 연 2억 달러 규모이고 첫 미납일은 12월 31일이에요. 레이커스는 성명을 내고 강하게 반발했어요.\n▸ 애틀랜타의 잘렌 존슨은 포틀랜드전에서 왼쪽 발목을 삐었어요. 구단은 10~14일 뒤 다시 검진한다고 발표했어요. 올 시즌 평균 19.7득점 8.9리바운드 6.2어시스트를 기록 중이에요.\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA결과 #BrooklynNets #DetroitPistons #MemphisGrizzlies #GoldenStateWarriors #MiamiHeat #ChicagoBulls #LosAngelesLakers #AtlantaHawks"
+}
