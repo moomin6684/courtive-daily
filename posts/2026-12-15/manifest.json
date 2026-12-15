@@ -40,8 +40,12 @@
     }
   ],
   "caption_file": "caption.txt",
-  "status": "pending",
+  "status": "published",
   "created_at": "2026-12-15T15:12:30+09:00",
   "source_data": "data/2026-12-15.json",
-  "force": true
+  "force": true,
+  "published_at": "2026-12-16T03:53:08+09:00",
+  "account": "courtive.media",
+  "media_id": "18142460911745142",
+  "permalink": "https://www.instagram.com/p/Dg-t3QvD00b/"
 }
