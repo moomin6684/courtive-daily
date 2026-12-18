@@ -1,0 +1,328 @@
+{
+  "date_kst": "12월 18일",
+  "us_game_date": "2026.12.17",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP · NBA.com",
+  "cover": {
+    "mode": "game_day",
+    "headline": "애틀랜타\n*19점 차* 뒤집었다",
+    "focus": {
+      "type": "score",
+      "game": 0
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "ATL",
+        "score": 122
+      },
+      "home": {
+        "abbr": "DEN",
+        "score": 115
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "POR",
+        "score": 108
+      },
+      "home": {
+        "abbr": "IND",
+        "score": 100
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "DAL",
+        "score": 108
+      },
+      "home": {
+        "abbr": "PHI",
+        "score": 111
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "ATL",
+      "home": "DEN",
+      "label": "알렉산더워커 32득점",
+      "headline": "애틀랜타 19점 차 뒤집고 원정승",
+      "away_leader": {
+        "name": "니켈 알렉산더워커",
+        "pts": 32,
+        "reb": 4,
+        "ast": 4
+      },
+      "home_leader": {
+        "name": "자말 머레이",
+        "pts": 33,
+        "reb": 5,
+        "ast": 10
+      }
+    },
+    {
+      "away": "POR",
+      "home": "IND",
+      "label": "모란트 21득점 · 13어시스트",
+      "headline": "포틀랜드 원정에서 4연패 탈출",
+      "away_leader": {
+        "name": "데니 아브디야",
+        "pts": 22,
+        "reb": 10,
+        "ast": 7
+      },
+      "home_leader": {
+        "name": "아론 네스미스",
+        "pts": 22,
+        "reb": 2,
+        "ast": 1
+      }
+    },
+    {
+      "away": "DAL",
+      "home": "PHI",
+      "label": "플래그 첫 트리플더블",
+      "headline": "필라델피아 4연패 탈출",
+      "away_leader": {
+        "name": "쿠퍼 플래그",
+        "pts": 19,
+        "reb": 13,
+        "ast": 13
+      },
+      "home_leader": {
+        "name": "타이리스 맥시",
+        "pts": 31,
+        "reb": 2,
+        "ast": 4
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "공식 발표",
+      "verification": "공식 발표 · 토론토 구단",
+      "teams": [
+        "TOR"
+      ],
+      "title": "카와이 레너드\n왼쪽 무릎\n관절경 수술",
+      "body": "치료 뒤 무릎 부기가 다시 생겼다\n다음 소식은 올스타 휴식기 뒤\n구단은 정규시즌 종료 전 복귀를 예상한다",
+      "source": "NBA.com · Hoops Rumors"
+    },
+    {
+      "status": "공식 발표",
+      "verification": "공식 발표 · NBA 사무국",
+      "teams": [
+        "DEN",
+        "POR"
+      ],
+      "title": "요키치 · 모란트\n몸싸움으로\n벌금 징계",
+      "body": "현지 15일 덴버-포틀랜드전 4쿼터 막판\n모란트가 요키치를 벤치 쪽으로 밀었다",
+      "source": "NBA.com",
+      "key": {
+        "value": "2.5",
+        "unit": "만 달러",
+        "label": "선수별 벌금 · NBA 발표"
+      }
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "BOS",
+        "w": 19,
+        "l": 8
+      },
+      {
+        "rank": 2,
+        "abbr": "PHI",
+        "w": 19,
+        "l": 9
+      },
+      {
+        "rank": 3,
+        "abbr": "MIA",
+        "w": 17,
+        "l": 9
+      },
+      {
+        "rank": 4,
+        "abbr": "ATL",
+        "w": 16,
+        "l": 10
+      },
+      {
+        "rank": 5,
+        "abbr": "DET",
+        "w": 15,
+        "l": 11
+      },
+      {
+        "rank": 6,
+        "abbr": "NYK",
+        "w": 15,
+        "l": 12
+      },
+      {
+        "rank": 7,
+        "abbr": "ORL",
+        "w": 13,
+        "l": 12
+      },
+      {
+        "rank": 8,
+        "abbr": "CHI",
+        "w": 11,
+        "l": 15
+      },
+      {
+        "rank": 9,
+        "abbr": "IND",
+        "w": 11,
+        "l": 16
+      },
+      {
+        "rank": 9,
+        "abbr": "CLE",
+        "w": 11,
+        "l": 16
+      },
+      {
+        "rank": 11,
+        "abbr": "TOR",
+        "w": 10,
+        "l": 16
+      },
+      {
+        "rank": 12,
+        "abbr": "BKN",
+        "w": 9,
+        "l": 17
+      },
+      {
+        "rank": 13,
+        "abbr": "WAS",
+        "w": 9,
+        "l": 18
+      },
+      {
+        "rank": 14,
+        "abbr": "CHA",
+        "w": 8,
+        "l": 17
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 23
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 23,
+        "l": 5
+      },
+      {
+        "rank": 2,
+        "abbr": "LAL",
+        "w": 20,
+        "l": 6
+      },
+      {
+        "rank": 3,
+        "abbr": "HOU",
+        "w": 20,
+        "l": 7
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 20,
+        "l": 8
+      },
+      {
+        "rank": 5,
+        "abbr": "MEM",
+        "w": 19,
+        "l": 9
+      },
+      {
+        "rank": 6,
+        "abbr": "POR",
+        "w": 16,
+        "l": 11
+      },
+      {
+        "rank": 7,
+        "abbr": "DAL",
+        "w": 15,
+        "l": 11
+      },
+      {
+        "rank": 8,
+        "abbr": "DEN",
+        "w": 14,
+        "l": 11
+      },
+      {
+        "rank": 9,
+        "abbr": "OKC",
+        "w": 14,
+        "l": 12
+      },
+      {
+        "rank": 9,
+        "abbr": "GSW",
+        "w": 14,
+        "l": 12
+      },
+      {
+        "rank": 11,
+        "abbr": "PHX",
+        "w": 12,
+        "l": 14
+      },
+      {
+        "rank": 12,
+        "abbr": "NOP",
+        "w": 8,
+        "l": 20
+      },
+      {
+        "rank": 13,
+        "abbr": "UTA",
+        "w": 7,
+        "l": 21
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 5,
+        "l": 20
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 3,
+        "l": 22
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP · NBA.com\n뉴스 · NBA.com · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.18\n\n애틀랜타 19점 차 뒤집었다\n\n미국 현지 12월 17일에는 3경기가 열렸어요. 애틀랜타가 덴버 원정에서 한때 19점까지 뒤진 경기를 뒤집었고, 댈러스의 쿠퍼 플래그는 데뷔 첫 트리플더블을 기록했어요.\n\n▸ 애틀랜타 122-115 덴버 · 니켈 알렉산더워커 32득점. 덴버에서는 자말 머레이가 33득점 10어시스트를, 니콜라 요키치가 29득점 11리바운드 9어시스트를 기록했어요. 덴버의 더마 드로잔은 자유투로 하킴 올라주원을 넘어 통산 득점 15위에 올랐어요(NBA.com).\n▸ 포틀랜드 108-100 인디애나 · 포틀랜드가 원정에서 4연패를 끊었어요. 데니 아브디야 22득점 10리바운드, 자 모란트 21득점 13어시스트. 인디애나는 타이리스 할리버튼이 결장했고 아론 네스미스가 22득점을 올렸어요.\n▸ 필라델피아 111-108 댈러스 · 필라델피아가 4연패를 끊었어요. 타이리스 맥시 31득점, 조엘 엠비드 30득점. 댈러스는 쿠퍼 플래그가 19득점 13리바운드 13어시스트로 데뷔 첫 트리플더블을 기록했지만 졌어요.\n\n▸ 토론토 구단은 카와이 레너드가 왼쪽 무릎 관절경 수술을 받았다고 발표했어요. 치료 뒤 부기가 다시 생겨 수술을 결정했고, 다음 소식은 올스타 휴식기 뒤에 알릴 예정이에요. 구단은 정규시즌이 끝나기 전 복귀를 예상하고 있어요.\n▸ NBA 사무국은 현지 15일 덴버-포틀랜드전 4쿼터 막판 몸싸움을 벌인 니콜라 요키치와 자 모란트에게 각각 2만 5천 달러 벌금을 매겼어요.\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA결과 #AtlantaHawks #DenverNuggets #PortlandTrailBlazers #Philadelphia76ers #DallasMavericks #TorontoRaptors"
+}
