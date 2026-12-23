@@ -1,0 +1,324 @@
+{
+  "date_kst": "12월 23일",
+  "us_game_date": "2026.12.22",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP · NBA.com",
+  "cover": {
+    "mode": "game_day",
+    "headline": "징계 사흘 만에\n밀워키 단장\n*해임됐다*",
+    "focus": {
+      "type": "team",
+      "team": "MIL"
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "TOR",
+        "score": 102
+      },
+      "home": {
+        "abbr": "WAS",
+        "score": 109
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "DET",
+        "score": 127
+      },
+      "home": {
+        "abbr": "OKC",
+        "score": 117
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "DAL",
+        "score": 128
+      },
+      "home": {
+        "abbr": "GSW",
+        "score": 118
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "TOR",
+      "home": "WAS",
+      "label": "퀵클리 커리어 최다 타이",
+      "headline": "워싱턴\n4쿼터에 뒤집었다",
+      "away_leader": {
+        "name": "이매뉴얼 퀵클리",
+        "pts": 40,
+        "reb": 3,
+        "ast": 6
+      },
+      "home_leader": {
+        "name": "AJ 디밴사",
+        "pts": 23,
+        "reb": 6,
+        "ast": 5
+      }
+    },
+    {
+      "away": "DET",
+      "home": "OKC",
+      "label": "양 팀 주전 대거 결장",
+      "headline": "디트로이트 3점슛 20개",
+      "away_leader": {
+        "name": "던컨 로빈슨",
+        "pts": 22,
+        "reb": 5,
+        "ast": 2
+      },
+      "home_leader": {
+        "name": "샤이 길저스알렉산더",
+        "pts": 31,
+        "reb": 2,
+        "ast": 4
+      }
+    },
+    {
+      "away": "DAL",
+      "home": "GSW",
+      "label": "커리가 결장한 골든스테이트",
+      "headline": "스무 살 첫 경기\n플래그 29득점",
+      "away_leader": {
+        "name": "쿠퍼 플래그",
+        "pts": 29,
+        "reb": 8,
+        "ast": 7
+      },
+      "home_leader": {
+        "name": "브랜딘 포지엠스키",
+        "pts": 29,
+        "reb": 4,
+        "ast": 11
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "공식 발표",
+      "verification": "공식 발표 · 구단 성명",
+      "teams": [
+        "MIL"
+      ],
+      "key": {
+        "value": "5–26",
+        "label": "시즌 성적 · 동부 최하위"
+      },
+      "title": "밀워키\n존 호스트 단장\n해임했다",
+      "body": "샐러리캡 우회 징계를 받은 지 사흘 만이다\n2017년 단장을 맡아 2021년 우승을 이뤘다\n새 농구 운영 책임자를 바로 찾는다",
+      "source": "NBA.com · Hoops Rumors"
+    },
+    {
+      "status": "공식 발표",
+      "verification": "공식 발표 · 금액은 보도",
+      "teams": [],
+      "title": "라스베이거스에\nNBA 새 구단\n생긴다",
+      "body": "NBA 이사회가 만장일치로 승인했다\n새 구단은 2029-30시즌 31번째로 합류한다\n입찰액은 130억 달러로 알려졌다",
+      "source": "NBA.com · AP"
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "BOS",
+        "w": 21,
+        "l": 8
+      },
+      {
+        "rank": 2,
+        "abbr": "MIA",
+        "w": 20,
+        "l": 9
+      },
+      {
+        "rank": 3,
+        "abbr": "PHI",
+        "w": 19,
+        "l": 10
+      },
+      {
+        "rank": 4,
+        "abbr": "ATL",
+        "w": 17,
+        "l": 11
+      },
+      {
+        "rank": 5,
+        "abbr": "DET",
+        "w": 17,
+        "l": 12
+      },
+      {
+        "rank": 6,
+        "abbr": "ORL",
+        "w": 15,
+        "l": 13
+      },
+      {
+        "rank": 7,
+        "abbr": "NYK",
+        "w": 15,
+        "l": 14
+      },
+      {
+        "rank": 8,
+        "abbr": "CLE",
+        "w": 13,
+        "l": 17
+      },
+      {
+        "rank": 9,
+        "abbr": "TOR",
+        "w": 12,
+        "l": 17
+      },
+      {
+        "rank": 9,
+        "abbr": "CHI",
+        "w": 12,
+        "l": 17
+      },
+      {
+        "rank": 9,
+        "abbr": "IND",
+        "w": 12,
+        "l": 17
+      },
+      {
+        "rank": 12,
+        "abbr": "BKN",
+        "w": 11,
+        "l": 18
+      },
+      {
+        "rank": 13,
+        "abbr": "WAS",
+        "w": 11,
+        "l": 19
+      },
+      {
+        "rank": 14,
+        "abbr": "CHA",
+        "w": 10,
+        "l": 18
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 26
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 25,
+        "l": 6
+      },
+      {
+        "rank": 2,
+        "abbr": "LAL",
+        "w": 23,
+        "l": 6
+      },
+      {
+        "rank": 3,
+        "abbr": "HOU",
+        "w": 21,
+        "l": 8
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 20,
+        "l": 10
+      },
+      {
+        "rank": 5,
+        "abbr": "MEM",
+        "w": 20,
+        "l": 11
+      },
+      {
+        "rank": 6,
+        "abbr": "DAL",
+        "w": 17,
+        "l": 11
+      },
+      {
+        "rank": 7,
+        "abbr": "POR",
+        "w": 17,
+        "l": 12
+      },
+      {
+        "rank": 8,
+        "abbr": "DEN",
+        "w": 15,
+        "l": 12
+      },
+      {
+        "rank": 9,
+        "abbr": "OKC",
+        "w": 15,
+        "l": 14
+      },
+      {
+        "rank": 9,
+        "abbr": "GSW",
+        "w": 15,
+        "l": 14
+      },
+      {
+        "rank": 9,
+        "abbr": "PHX",
+        "w": 15,
+        "l": 14
+      },
+      {
+        "rank": 12,
+        "abbr": "NOP",
+        "w": 8,
+        "l": 23
+      },
+      {
+        "rank": 13,
+        "abbr": "UTA",
+        "w": 7,
+        "l": 23
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 5,
+        "l": 23
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 4,
+        "l": 24
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP\n뉴스 · NBA.com · AP · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.23\n\n징계 사흘 만에 밀워키 단장 해임됐다\n\n밀워키가 존 호스트 단장을 해임했어요. NBA가 샐러리캡 우회를 이유로 자격 정지 징계를 내린 지 사흘 만이에요. 미국 현지 12월 22일에는 3경기가 열렸고, 워싱턴이 4쿼터에 토론토를 상대로 역전승을 거뒀어요.\n\n▸ 워싱턴 109-102 토론토 · 4쿼터에 7점 차로 뒤지던 워싱턴이 16-2로 몰아치며 승부를 뒤집었어요. AJ 디밴사와 카이샨 조지가 23득점씩, 앤서니 데이비스는 15득점 16리바운드. 토론토 이매뉴얼 퀵클리는 자유투 16개를 모두 넣고 커리어 최다 타이인 40득점을 올렸지만 팀은 졌어요.\n▸ 디트로이트 127-117 OKC · 디트로이트가 3점슛 42개 중 20개를 넣었어요. 던컨 로빈슨 22득점, 대니스 젠킨스 21득점. OKC는 샤이 길저스알렉산더가 31득점. 두 팀 모두 주전이 여럿 빠졌어요.\n▸ 댈러스 128-118 골든스테이트 · 하루 전 스무 살이 된 쿠퍼 플래그가 29득점 8리바운드 7어시스트. 스테픈 커리가 빠진 골든스테이트는 브랜딘 포지엠스키가 29득점 11어시스트로 맞섰어요.\n\n▸ 밀워키 존 호스트 단장 해임(공식 발표) · 2017년부터 단장을 맡아 2021년 우승을 이뤘어요. 게리 트렌트 주니어 계약과 관련한 샐러리캡 우회로 2027년 8월 31일까지 자격 정지 징계를 받은 상태였어요. 밀워키는 5승 26패로 동부 최하위예요.\n▸ 라스베이거스 새 구단(공식 발표) · NBA 이사회가 만장일치로 승인했어요. 2029-30시즌부터 31번째 구단으로 합류해요. 입찰액은 새 경기장 건설비를 포함해 130억 달러로 보도됐어요.\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA결과 #MilwaukeeBucks #WashingtonWizards #DetroitPistons #DallasMavericks #LasVegasNBA"
+}
