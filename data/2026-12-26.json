@@ -1,0 +1,357 @@
+{
+  "date_kst": "12월 26일",
+  "us_game_date": "2026.12.25",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP",
+  "cover": {
+    "mode": "game_day",
+    "headline": "웸반야마\n*41득점*\n뉴욕 꺾었다",
+    "focus": {
+      "type": "score",
+      "game": 0
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "SAS",
+        "score": 93
+      },
+      "home": {
+        "abbr": "NYK",
+        "score": 91
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "MIA",
+        "score": 85
+      },
+      "home": {
+        "abbr": "BOS",
+        "score": 131
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "PHI",
+        "score": 126
+      },
+      "home": {
+        "abbr": "LAL",
+        "score": 104
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "OKC",
+        "score": 114
+      },
+      "home": {
+        "abbr": "MIN",
+        "score": 107
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "DEN",
+        "score": 116
+      },
+      "home": {
+        "abbr": "GSW",
+        "score": 108
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "SAS",
+      "home": "NYK",
+      "label": "파이널 재대결",
+      "headline": "샌안토니오 2점 차로 이겼다",
+      "away_leader": {
+        "name": "빅터 웸반야마",
+        "pts": 41,
+        "reb": 13,
+        "ast": 0
+      },
+      "home_leader": {
+        "name": "제일런 브런슨",
+        "pts": 32,
+        "reb": 7,
+        "ast": 5
+      }
+    },
+    {
+      "away": "PHI",
+      "home": "LAL",
+      "label": "르브론 24득점 12리바운드",
+      "headline": "필라델피아 15점 차 뒤집었다",
+      "max_deficit_overcome": 15,
+      "away_leader": {
+        "name": "타이리스 맥시",
+        "pts": 29,
+        "reb": 4,
+        "ast": 4
+      },
+      "home_leader": {
+        "name": "오스틴 리브스",
+        "pts": 25,
+        "reb": 7,
+        "ast": 6
+      }
+    },
+    {
+      "away": "DEN",
+      "home": "GSW",
+      "label": "요키치 트리플더블",
+      "headline": "덴버 3쿼터에만 37점 몰아쳤다",
+      "away_leader": {
+        "name": "자말 머레이",
+        "pts": 27,
+        "reb": 3,
+        "ast": 7
+      },
+      "home_leader": {
+        "name": "스테픈 커리",
+        "pts": 23,
+        "reb": 3,
+        "ast": 2
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "보도",
+      "verification": "The Athletic · Yahoo 보도",
+      "teams": [
+        "PHI",
+        "LAL"
+      ],
+      "key": {
+        "value": "21",
+        "unit": "경기",
+        "label": "크리스마스 출전 · 역대 최다"
+      },
+      "title": "르브론 · 브로니\n부자 맞대결\n역대 최초다",
+      "body": "4쿼터 막판 두 사람이 서로를 수비했다\n르브론은 아들과 맞붙은 첫 NBA 선수다\n지난여름 레이커스를 떠나 필라델피아로 갔다",
+      "source": "The Athletic · AP"
+    },
+    {
+      "status": "공식 발표",
+      "verification": "두 구단 발표",
+      "teams": [
+        "POR",
+        "MIL"
+      ],
+      "key": {
+        "value": "6400만",
+        "unit": "달러",
+        "label": "밀워키와 맺었던 4년 계약"
+      },
+      "title": "트렌트 주니어\n밀워키 떠나\n포틀랜드 간다",
+      "body": "NBA는 밀워키가 샐러리캡을 우회했다고 봤다\n밀워키는 계약을 끝냈고 포틀랜드가 영입했다\n포틀랜드는 계약 조건을 공개하지 않았다",
+      "source": "CBS · Hoops Rumors"
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "BOS",
+        "w": 23,
+        "l": 8
+      },
+      {
+        "rank": 2,
+        "abbr": "PHI",
+        "w": 20,
+        "l": 11
+      },
+      {
+        "rank": 2,
+        "abbr": "MIA",
+        "w": 20,
+        "l": 11
+      },
+      {
+        "rank": 4,
+        "abbr": "ATL",
+        "w": 18,
+        "l": 11
+      },
+      {
+        "rank": 5,
+        "abbr": "DET",
+        "w": 17,
+        "l": 13
+      },
+      {
+        "rank": 6,
+        "abbr": "ORL",
+        "w": 15,
+        "l": 14
+      },
+      {
+        "rank": 7,
+        "abbr": "NYK",
+        "w": 15,
+        "l": 16
+      },
+      {
+        "rank": 8,
+        "abbr": "CLE",
+        "w": 14,
+        "l": 17
+      },
+      {
+        "rank": 9,
+        "abbr": "CHI",
+        "w": 13,
+        "l": 17
+      },
+      {
+        "rank": 9,
+        "abbr": "IND",
+        "w": 13,
+        "l": 17
+      },
+      {
+        "rank": 11,
+        "abbr": "TOR",
+        "w": 12,
+        "l": 18
+      },
+      {
+        "rank": 12,
+        "abbr": "CHA",
+        "w": 11,
+        "l": 18
+      },
+      {
+        "rank": 13,
+        "abbr": "BKN",
+        "w": 11,
+        "l": 19
+      },
+      {
+        "rank": 14,
+        "abbr": "WAS",
+        "w": 11,
+        "l": 20
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 27
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 27,
+        "l": 6
+      },
+      {
+        "rank": 2,
+        "abbr": "LAL",
+        "w": 23,
+        "l": 8
+      },
+      {
+        "rank": 3,
+        "abbr": "HOU",
+        "w": 22,
+        "l": 8
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 21,
+        "l": 11
+      },
+      {
+        "rank": 4,
+        "abbr": "MEM",
+        "w": 21,
+        "l": 11
+      },
+      {
+        "rank": 6,
+        "abbr": "DAL",
+        "w": 18,
+        "l": 11
+      },
+      {
+        "rank": 7,
+        "abbr": "DEN",
+        "w": 17,
+        "l": 12
+      },
+      {
+        "rank": 8,
+        "abbr": "POR",
+        "w": 17,
+        "l": 13
+      },
+      {
+        "rank": 9,
+        "abbr": "OKC",
+        "w": 17,
+        "l": 14
+      },
+      {
+        "rank": 10,
+        "abbr": "PHX",
+        "w": 15,
+        "l": 15
+      },
+      {
+        "rank": 11,
+        "abbr": "GSW",
+        "w": 15,
+        "l": 16
+      },
+      {
+        "rank": 12,
+        "abbr": "UTA",
+        "w": 8,
+        "l": 23
+      },
+      {
+        "rank": 13,
+        "abbr": "NOP",
+        "w": 8,
+        "l": 24
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 6,
+        "l": 23
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 4,
+        "l": 25
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP\n뉴스 · The Athletic · Yahoo · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.26\n\n웸반야마 41득점 뉴욕 꺾었다\n\n미국 현지 크리스마스에 5경기가 열렸어요. 지난 파이널에서 만났던 두 팀의 재대결에서는 샌안토니오가 뉴욕을 2점 차로 이겼어요.\n\n▸ 샌안토니오 93-91 뉴욕 · 16점 차로 앞서다 79-79 동점을 내줬지만, 종료 1분 3초 전 빅터 웸반야마가 3점슛에 추가 자유투까지 넣어 85-80으로 달아났어요. 웸반야마 41득점 13리바운드. 뉴욕은 제일런 브런슨이 32득점으로 맞섰지만 4연패에 빠졌어요.\n▸ 필라델피아 126-104 레이커스 · 1쿼터에 15점 차까지 뒤졌지만 역전승했어요. 타이리스 맥시 29득점, LA에 돌아온 르브론 제임스 24득점 12리바운드. 레이커스는 루카 돈치치가, 필라델피아는 조엘 엠비드가 결장했어요.\n▸ 덴버 116-108 골든스테이트 · 전반을 4점 뒤진 채 마쳤지만 3쿼터를 37-25로 앞섰어요. 자말 머레이 27득점, 니콜라 요키치 22득점 14리바운드 14어시스트 트리플더블.\n\n그 밖의 경기\n▸ 보스턴 131-85 마이애미 · 제이슨 테이텀 30득점 9어시스트. 보스턴은 11연승이에요.\n▸ OKC 114-107 미네소타 · 샤이 길저스알렉산더 38득점, 재러드 맥케인 31득점\n\n▸ 르브론·브로니 부자 맞대결(보도) · 4쿼터 막판 두 사람이 서로를 수비했어요. 르브론은 아들과 상대 팀으로 맞붙은 첫 NBA 선수가 됐어요. 이날은 르브론의 21번째 크리스마스 경기로, 역대 최다 기록이에요.\n▸ 게리 트렌트 주니어, 포틀랜드행(공식 발표) · NBA가 밀워키의 샐러리캡 우회를 이유로 징계한 뒤, 밀워키가 트렌트 주니어와의 계약을 끝냈고 포틀랜드가 영입을 발표했어요. 계약 조건은 공개되지 않았어요.\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #NBA크리스마스 #Wembanyama #Spurs #LeBronJames #Sixers #Nuggets"
+}
