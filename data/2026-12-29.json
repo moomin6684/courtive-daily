@@ -1,0 +1,342 @@
+{
+  "date_kst": "12월 29일",
+  "us_game_date": "2026.12.28",
+  "timestamp": "auto",
+  "disclaimer": "",
+  "data_source": "CBS · AP",
+  "cover": {
+    "mode": "game_day",
+    "headline": "드로잔\n26경기 뛰고\n*방출됐다*",
+    "focus": {
+      "type": "team",
+      "team": "DEN"
+    }
+  },
+  "games": [
+    {
+      "away": {
+        "abbr": "NOP",
+        "score": 95
+      },
+      "home": {
+        "abbr": "TOR",
+        "score": 108
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "CLE",
+        "score": 120
+      },
+      "home": {
+        "abbr": "BOS",
+        "score": 134
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "GSW",
+        "score": 107
+      },
+      "home": {
+        "abbr": "PHX",
+        "score": 110
+      },
+      "ot": 0
+    },
+    {
+      "away": {
+        "abbr": "MIN",
+        "score": 113
+      },
+      "home": {
+        "abbr": "DEN",
+        "score": 101
+      },
+      "ot": 0
+    }
+  ],
+  "featured": [
+    {
+      "away": "CLE",
+      "home": "BOS",
+      "label": "2017-18시즌 이후 최장",
+      "headline": "보스턴 12연승\n멈추지 않는다",
+      "away_leader": {
+        "name": "도노반 미첼",
+        "pts": 24,
+        "reb": 3,
+        "ast": 5
+      },
+      "home_leader": {
+        "name": "페이튼 프리처드",
+        "pts": 28,
+        "reb": 3,
+        "ast": 5
+      }
+    },
+    {
+      "away": "GSW",
+      "home": "PHX",
+      "label": "부커 막판 자유투 2개",
+      "headline": "피닉스\n3점 차로 버텼다",
+      "away_leader": {
+        "name": "브랜던 윌리엄스",
+        "pts": 34,
+        "reb": 5,
+        "ast": 5
+      },
+      "home_leader": {
+        "name": "데빈 부커",
+        "pts": 32,
+        "reb": 1,
+        "ast": 4
+      }
+    },
+    {
+      "away": "NOP",
+      "home": "TOR",
+      "label": "퀵클리 3쿼터 15득점",
+      "headline": "토론토 3쿼터에\n승부를 갈랐다",
+      "away_leader": {
+        "name": "사디크 베이",
+        "pts": 16,
+        "reb": 3,
+        "ast": 2
+      },
+      "home_leader": {
+        "name": "RJ 바렛",
+        "pts": 27,
+        "reb": 4,
+        "ast": 5
+      }
+    }
+  ],
+  "news": [
+    {
+      "status": "공식 발표",
+      "verification": "덴버 구단 발표",
+      "teams": [
+        "DEN"
+      ],
+      "key": {
+        "value": "9.8",
+        "unit": "득점",
+        "label": "드로잔 덴버 평균"
+      },
+      "title": "덴버\n드로잔을\n방출했다",
+      "body": "지난 9월 1년 계약으로 합류했다\n26경기 모두 교체로 출전했다\n웨이버를 통과하면 자유계약선수가 된다",
+      "source": "NBA.com · Hoops Rumors"
+    },
+    {
+      "status": "부상 업데이트",
+      "verification": "구단 발표 · 복귀일 미정",
+      "teams": [
+        "GSW"
+      ],
+      "key": {
+        "value": "4–10",
+        "label": "커리 결장 경기 팀 성적"
+      },
+      "title": "커리\n오른쪽 무릎\n뼈 타박상",
+      "body": "미네소타전 막판에 무릎을 다쳤다\n큰 부상은 피했고 매일 상태를 확인한다\n피닉스전은 결장했고 팀은 3점 차로 졌다",
+      "source": "AP · Hoops Rumors"
+    }
+  ],
+  "standings": {
+    "note": "",
+    "east": [
+      {
+        "rank": 1,
+        "abbr": "BOS",
+        "w": 24,
+        "l": 8
+      },
+      {
+        "rank": 2,
+        "abbr": "PHI",
+        "w": 21,
+        "l": 11
+      },
+      {
+        "rank": 3,
+        "abbr": "MIA",
+        "w": 20,
+        "l": 12
+      },
+      {
+        "rank": 4,
+        "abbr": "DET",
+        "w": 19,
+        "l": 13
+      },
+      {
+        "rank": 5,
+        "abbr": "ATL",
+        "w": 18,
+        "l": 13
+      },
+      {
+        "rank": 6,
+        "abbr": "ORL",
+        "w": 17,
+        "l": 14
+      },
+      {
+        "rank": 7,
+        "abbr": "NYK",
+        "w": 16,
+        "l": 16
+      },
+      {
+        "rank": 8,
+        "abbr": "CLE",
+        "w": 15,
+        "l": 18
+      },
+      {
+        "rank": 9,
+        "abbr": "IND",
+        "w": 14,
+        "l": 18
+      },
+      {
+        "rank": 10,
+        "abbr": "CHI",
+        "w": 13,
+        "l": 18
+      },
+      {
+        "rank": 10,
+        "abbr": "CHA",
+        "w": 13,
+        "l": 18
+      },
+      {
+        "rank": 12,
+        "abbr": "TOR",
+        "w": 13,
+        "l": 19
+      },
+      {
+        "rank": 13,
+        "abbr": "BKN",
+        "w": 12,
+        "l": 20
+      },
+      {
+        "rank": 14,
+        "abbr": "WAS",
+        "w": 12,
+        "l": 21
+      },
+      {
+        "rank": 15,
+        "abbr": "MIL",
+        "w": 5,
+        "l": 28
+      }
+    ],
+    "west": [
+      {
+        "rank": 1,
+        "abbr": "SAS",
+        "w": 28,
+        "l": 6
+      },
+      {
+        "rank": 2,
+        "abbr": "LAL",
+        "w": 24,
+        "l": 8
+      },
+      {
+        "rank": 3,
+        "abbr": "HOU",
+        "w": 22,
+        "l": 9
+      },
+      {
+        "rank": 4,
+        "abbr": "MEM",
+        "w": 22,
+        "l": 12
+      },
+      {
+        "rank": 4,
+        "abbr": "MIN",
+        "w": 22,
+        "l": 12
+      },
+      {
+        "rank": 6,
+        "abbr": "DAL",
+        "w": 19,
+        "l": 11
+      },
+      {
+        "rank": 7,
+        "abbr": "DEN",
+        "w": 18,
+        "l": 13
+      },
+      {
+        "rank": 8,
+        "abbr": "OKC",
+        "w": 18,
+        "l": 14
+      },
+      {
+        "rank": 9,
+        "abbr": "POR",
+        "w": 17,
+        "l": 15
+      },
+      {
+        "rank": 10,
+        "abbr": "PHX",
+        "w": 16,
+        "l": 16
+      },
+      {
+        "rank": 11,
+        "abbr": "GSW",
+        "w": 16,
+        "l": 17
+      },
+      {
+        "rank": 12,
+        "abbr": "UTA",
+        "w": 9,
+        "l": 24
+      },
+      {
+        "rank": 13,
+        "abbr": "NOP",
+        "w": 8,
+        "l": 26
+      },
+      {
+        "rank": 14,
+        "abbr": "LAC",
+        "w": 6,
+        "l": 25
+      },
+      {
+        "rank": 15,
+        "abbr": "SAC",
+        "w": 4,
+        "l": 26
+      }
+    ]
+  },
+  "closing": {
+    "title": "NBA 소식은\n코티브에서",
+    "follow_cta": "매일 전해주는 NBA 소식",
+    "save_cta": "오늘의 브리핑은 저장해 두세요",
+    "references": "경기 · CBS Sports · AP\n뉴스 · NBA.com · AP · Hoops Rumors"
+  },
+  "caption": "NOW / DAILY BRIEF · 2026.12.29\n\n드로잔 26경기 뛰고 방출됐다\n\n덴버가 더마 드로잔을 방출했어요. 미국 현지 12월 28일에는 4경기가 열렸고, 보스턴은 12연승을 달렸어요.\n\n▸ 보스턴 134-120 클리블랜드 · 페이튼 프리처드가 3점슛 7개를 포함해 28득점을 올렸어요. 제이슨 테이텀 22득점 7어시스트, 폴 조지 20득점 8리바운드 6어시스트. 12연승은 현재 리그에서 가장 긴 연승이자 보스턴의 2017-18시즌 이후 최장 기록이에요. 클리블랜드는 도노반 미첼과 제임스 하든이 24득점씩 올렸어요.\n▸ 피닉스 110-107 골든스테이트 · 23점 차까지 앞서다 종료 18초 전 1점 차로 쫓겼지만, 데빈 부커가 종료 6.3초 전 자유투 2개를 넣어 승리를 지켰어요. 부커 32득점. 골든스테이트는 브랜던 윌리엄스가 벤치에서 나와 시즌 최다인 34득점을 올렸어요.\n▸ 토론토 108-95 뉴올리언스 · 3쿼터에 31-17로 앞서며 승부를 갈랐어요. RJ 바렛 27득점, 이매뉴얼 퀵클리 23득점. 뉴올리언스는 8연패예요.\n\n그 밖의 경기\n▸ 미네소타 113-101 덴버 · 제이든 맥대니얼스 25득점, 루디 고베어 17득점 20리바운드. 덴버는 니콜라 요키치가 32득점을 올렸지만 4연승을 마감했어요.\n\n▸ 더마 드로잔 방출(공식 발표) · 드로잔은 지난 9월 덴버와 1년 계약을 맺고 26경기에서 평균 9.8득점을 기록했어요. 웨이버를 통과하면 자유계약선수가 돼요.\n▸ 스테픈 커리, 오른쪽 무릎 뼈 타박상(부상 업데이트) · 미네소타전 막판에 다쳤지만 큰 부상은 피했어요. 골든스테이트는 매일 상태를 확인하기로 했어요. 커리는 피닉스전에 결장했어요.\n\n#NBA #NBA데일리 #코티브 #COURTIVE #농구 #DeMarDeRozan #Nuggets #Celtics #StephenCurry #DevinBooker"
+}
